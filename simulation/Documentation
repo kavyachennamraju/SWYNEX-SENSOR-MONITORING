@@ -1,1 +1,214 @@
+SWYNEX INTERNSHIP PROJECT
 
+SENSOR MONITORING SYSTEM
+
+1. Introduction
+
+The Sensor Monitoring System is developed as part of the SWYNEX internship program. The main purpose of this project is to monitor different sensor parameters such as temperature, voltage, and current using an Arduino Uno.
+
+The system reads analog input values, processes the readings, compares them with predefined threshold values, and displays the results through the Serial Monitor.
+
+The project is simulated using the Wokwi online Arduino simulator.
+
+2. Objectives
+
+The main objectives of this project are:
+
+- To monitor temperature, voltage, and current parameters.
+- To interface sensors and analog input devices with Arduino Uno.
+- To measure and process analog input values.
+- To compare sensor readings with predefined threshold values.
+- To identify abnormal readings.
+- To display monitoring results through the Serial Monitor.
+- To process a predefined mock dataset.
+
+3. Hardware Components
+
+The following components are used in the simulation:
+
+1. Arduino Uno
+2. NTC Temperature Sensor
+3. Potentiometer 1
+4. Potentiometer 2
+5. Connecting wires
+
+4. Software Requirements
+
+- Arduino Programming (C/C++)
+- Wokwi Online Simulator
+- Serial Monitor
+
+5. System Architecture
+
+The system consists of three main monitoring functions:
+
+1. Temperature Monitoring
+2. Voltage Monitoring
+3. Current Monitoring
+
+The analog inputs are processed by the Arduino Uno. The measured values are compared with their respective threshold limits. The output is displayed through the Serial Monitor.
+
+6. Pin Configuration
+
+The Arduino program defines the following input pins:
+
+Parameter| Arduino Pin
+Temperature| A0
+Voltage| A1
+Current| A2
+
+The simulation uses an NTC temperature sensor and two potentiometers as analog input devices.
+
+Note: Verify the circuit connections against the program before final submission. In the current Wokwi diagram, the NTC output is connected to A2, while the program expects temperature on A0. The potentiometer connections are A0 and A1.
+
+7. Threshold Values
+
+The program uses the following predefined threshold values:
+
+Parameter| Threshold| Unit
+Temperature| 56| °C
+Voltage| 4| V
+Current| 5| A
+
+When the measured value exceeds its threshold, the system displays a warning message.
+
+8. Working Principle
+
+8.1 Temperature Monitoring
+
+The NTC temperature sensor provides an analog input to the Arduino.
+
+The program calculates the resistance of the thermistor and uses the Beta equation to estimate the temperature in Celsius.
+
+The calculated temperature is compared with the predefined limit of 56°C.
+
+8.2 Voltage Monitoring
+
+The Arduino reads the analog input from the voltage simulation potentiometer.
+
+The program converts the analog reading into voltage using the formula:
+
+Voltage = Analog Reading × (5.0 / 1023.0)
+
+The measured voltage is compared with the threshold of 4 V.
+
+8.3 Current Monitoring
+
+The current simulation uses an analog input from a potentiometer.
+
+The program converts the analog reading into a simulated current value using:
+
+Current = Analog Reading × (10.0 / 1023.0)
+
+The calculated value is compared with the threshold of 5 A.
+
+Note: Voltage and current values are simulated estimates, not measurements from actual voltage and current transducers.
+
+9. Monitoring Functions
+
+The project supports the following monitoring operations:
+
+- Live Monitoring: Displays temperature, voltage, and current readings.
+- Voltage Monitoring: Displays only voltage readings.
+- Current Monitoring: Displays only current readings.
+- Temperature Monitoring: Displays only temperature readings.
+- All Sensors Monitoring: Displays all three sensor readings.
+- Mock Dataset Monitoring: Processes predefined sample records.
+
+10. Serial Monitor Commands
+
+The user can control the project through the Serial Monitor.
+
+Command| Function
+M| Mock Dataset
+L| Live Monitoring
+V| Voltage Monitoring
+C| Current Monitoring
+T| Temperature Monitoring
+A| All Sensors Monitoring
+
+The program operates at a serial communication speed of 9600 baud.
+
+11. Mock Dataset Processing
+
+The project contains a predefined dataset consisting of 24 sample records.
+
+Each record contains:
+
+- Sample ID
+- Timestamp
+- Sensor name
+- Measured value
+- Threshold value
+- Original status
+
+The program processes each record and checks whether its value exceeds the corresponding threshold.
+
+The result is displayed as either:
+
+- NORMAL
+- THRESHOLD EXCEEDED
+
+After processing all records, the program displays the total number of records processed.
+
+12. Output and Results
+
+The Serial Monitor displays:
+
+- Temperature readings
+- Voltage readings
+- Current readings
+- Threshold values
+- Normal or threshold-exceeded status
+- Mock dataset processing results
+
+The system helps identify values that exceed the specified limits.
+
+13. Applications
+
+The concept of sensor monitoring can be applied in:
+
+- Industrial monitoring systems
+- Electrical equipment monitoring
+- Temperature monitoring systems
+- Battery monitoring applications
+- Laboratory monitoring systems
+- Embedded system applications
+
+14. Advantages
+
+- Simple and easy-to-understand implementation.
+- Real-time analog input monitoring in simulation.
+- Individual and combined monitoring options.
+- Automatic threshold comparison.
+- Easy observation through Serial Monitor.
+- Supports predefined dataset processing.
+
+15. Future Scope
+
+The project can be further improved by:
+
+- Integrating actual voltage and current sensors.
+- Adding an LCD or OLED display.
+- Implementing wireless communication using Wi-Fi or Bluetooth.
+- Developing an IoT-based monitoring dashboard.
+- Adding automatic alerts for abnormal readings.
+- Storing sensor data for future analysis.
+
+16. Conclusion
+
+The Sensor Monitoring System was developed as part of the SWYNEX internship using Arduino Uno and the Wokwi simulation platform.
+
+The project demonstrates analog input acquisition, sensor parameter calculation, threshold comparison, and mock dataset processing.
+
+It provides a basic understanding of embedded systems, sensor interfacing, and monitoring applications. The project can be extended into an IoT-based monitoring system with real sensors and wireless communication.
+
+17. Project Links
+
+Wokwi Simulation:
+
+https://wokwi.com/projects/484822736113424385
+
+GitHub Repository:
+
+https://github.com/kavyachennamraju/SWYNEX-SENSOR-MONITORING
